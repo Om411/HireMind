@@ -1,0 +1,8 @@
+John Doe
+Pune, Maharashtra | johndoe@email.com
+
+I am a highly motivated final-year student pursuing a Bachelor of Technology in Computer Science and Engineering, seeking a graduate software engineering role to leverage my passion for building scalable systems. My academic journey has been defined by a rigorous focus on core computer science principles, specifically C++, Data Structures and Algorithms (DSA), and Dynamic Programming. I consistently apply these concepts to tackle complex logical challenges and optimize algorithms, demonstrating a strong foundation in analytical problem-solving.
+
+In the realm of software architecture, I have demonstrated practical expertise through the design and development of "ShopFlow," an enterprise-grade e-commerce microservices system. This comprehensive project involved engineering distributed systems using the Saga pattern for transaction management and integrating message brokers such as Kafka and RabbitMQ to ensure seamless asynchronous communication. To further elevate the platform, I integrated an innovative AI Shopping Agent, showcasing my ability to blend modern backend architectural patterns with artificial intelligence to deliver robust user experiences.
+
+Beyond my technical coursework, I actively engage in professional development and technical recruitment initiatives. I have rigorously prepared for top-tier enterprise software engineering assessments and actively participated in competitive group discussions analyzing the broader impacts of modern technology. This combination of deep technical proficiency in microservices, hands-on project experience, and a commitment to continuous learning positions me to contribute effectively to a fast-paced technology team.
