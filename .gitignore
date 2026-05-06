@@ -8,6 +8,7 @@ node_modules/
 # ========================
 # Environment & Secrets
 # ========================
+backend/.env
 .env
 .env.*
 !.env.example
@@ -66,3 +67,6 @@ Desktop.ini
 *.cert
 coverage/
 .nyc_output/
+
+# other
+README.md
